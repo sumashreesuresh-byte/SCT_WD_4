@@ -1,0 +1,135 @@
+* {
+  box-sizing: border-box;
+  font-family: "Segoe UI", sans-serif;
+}
+
+body {
+  background: linear-gradient(135deg, #fde2e4, #e0c3fc);
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.app {
+  background: white;
+  width: 460px;
+  padding: 25px;
+  border-radius: 20px;
+  box-shadow: 0 10px 25px rgba(0,0,0,0.15);
+}
+
+h1 {
+  text-align: center;
+  margin-bottom: 20px;
+}
+
+/* ADD BOX */
+.add-box {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+input, select {
+  padding: 10px;
+  border-radius: 10px;
+  border: 1px solid #ccc;
+}
+
+.add-box button {
+  background: #f472b6;
+  color: white;
+  border: none;
+  padding: 10px;
+  border-radius: 10px;
+  cursor: pointer;
+}
+
+/* FILTER */
+.filter {
+  display: flex;
+  justify-content: space-between;
+  margin: 15px 0;
+}
+
+.filter button {
+  font-size: 12px;
+  padding: 6px 10px;
+  border: none;
+  border-radius: 8px;
+  background: #e5e7eb;
+  cursor: pointer;
+}
+
+/* TASK LIST */
+ul {
+  list-style: none;
+  padding: 0;
+}
+
+li {
+  background: #fdf2f8;
+  padding: 12px;
+  border-radius: 14px;
+  margin-bottom: 10px;
+}
+
+li.completed {
+  opacity: 0.6;
+  text-decoration: line-through;
+}
+
+.task-top {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.badge {
+  font-size: 11px;
+  padding: 4px 8px;
+  border-radius: 10px;
+  background: #c7d2fe;
+}
+
+.actions {
+  margin-top: 8px;
+  display: flex;
+  gap: 6px;
+}
+
+.actions button {
+  font-size: 11px;
+  padding: 6px 8px;
+  border-radius: 8px;
+  border: none;
+  cursor: pointer;
+}
+
+.edit { background: #a78bfa; color: white; }
+.delete { background: #f87171; color: white; }
+/* STATUS COLORS */
+.status {
+  font-size: 11px;
+  padding: 4px 8px;
+  border-radius: 10px;
+  margin-left: 6px;
+}
+
+.pending { background: #fde68a; }
+.hold { background: #fca5a5; }
+.done { background: #86efac; }
+
+select.status-select {
+  margin-top: 6px;
+  padding: 6px;
+  border-radius: 8px;
+}
+/* ACTIVE FILTER GLOW */
+.filter button.active {
+  background: #f472b6;
+  color: white;
+  box-shadow: 0 0 10px rgba(244, 114, 182, 0.8);
+  transform: scale(1.05);
+}
